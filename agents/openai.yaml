@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 339"
-  short_description: "未来圣物：把照片的气质收成一枚被时间磨过、古老秩序与精密制造合一的浅浮雕纪念章"
+  short_description: "黑底暗金圆盘·金属浅浮雕·神殿铭文碑：把照片的气质收成一枚被时间磨过、古老秩序与精密制造合一的浅浮雕纪念章"
   default_prompt: "Use $xxd-panel-339 to turn my photo into Future Relic artwork."

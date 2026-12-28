@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 339｜Future Relic: keeps the photo and draws out its deeper character, relationships and rhythm as one small worn medal in low relief, as if found by a future archaeologist — ancient sacred order and precise engineering merge into a single ornament language, with etched-metal and medallic surfaces, exact but warm lines, signs of handwork and time wear, a centred yet not rigidly symmetrical weight in calm whitespace, deep blues, aged metals and warm mineral tones drawn from the photo, and only faint inscription-like text. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-339 or asks for a future relic, ancient-future medal, bas-relief emblem or sacred engineering symbol from a photo.",
-  "short_description": "未来圣物：把照片的气质收成一枚被时间磨过、古老秩序与精密制造合一的浅浮雕纪念章",
+  "short_description": "黑底暗金圆盘·金属浅浮雕·神殿铭文碑：把照片的气质收成一枚被时间磨过、古老秩序与精密制造合一的浅浮雕纪念章",
   "zh-CN": {
-    "name": "未来圣物",
+    "name": "黑底暗金圆盘·金属浅浮雕·神殿铭文碑",
+    "old_name": "未来圣物",
+    "open": "上半截还是鲜亮的风景，下半截压成了黑底暗金的浮雕。山海和球场褪掉彩色，嵌进了圆环和星芒之间。",
+    "points": [
+      {
+        "title": "只留一座蒙古包",
+        "text": "草原蒙古包那张，远处的小蒙古包和围栏都没画，只留近处那座大的。头顶悬着一轮大圆盘，脚下是几道起伏的草浪。一座包配一轮圆盘，看着像刻在徽章上的图腾。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "球场改行当星盘",
+        "text": "夜晚足球场那张，穹顶和球场被压成了同心椭圆。中圈开球点隆成金球，四周排着月相和星芒。靠这些天象标记，体育馆换成了古老的星象仪。",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "精密的刻度配古旧的风景，怎么才不像硬拼？办法是拉进同一种材质：景物和抽象结构全用金属浅浮雕和蚀刻。颜色收成暗底配暗金，工程线条就成了器物纹样。",
+    "trick_prompt": "深色磨损底板上的暗金色金属浅浮雕，主体与精密刻度环、星芒同体铸造，保留古器磨损质感，避免数字矢量感。",
+    "when": "适合宽阔地貌或整齐结构的照片。比如山谷、弯折河道、球场穹顶，或山坡寺庙。",
     "tagline": "把照片的气质收成一枚被时间磨损过的未来浅浮雕纪念章。",
     "look": "下半不照抄照片，而是把主体的气质、关系和节奏提炼成一枚小小的器物：像纪念章、圣牌或古代浮雕，又带着精密制造的结构。古老的神圣秩序和机械工程变成同一种纹样，线条精确却不冰冷，表面有金属蚀刻、人工痕迹和时间磨损。主体立在中心、有重量，但会在秩序里留一点自然生长的变化，四周是安静的留白。颜色从照片取来，往深邃蓝、旧金属和温暖矿物色收，文字只是几道像铭文或档案记录的痕迹。",
     "traits": [
