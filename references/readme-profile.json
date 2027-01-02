@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 339｜Future Relic: keeps the photo and draws out its deeper character, relationships and rhythm as one small worn medal in low relief, as if found by a future archaeologist — ancient sacred order and precise engineering merge into a single ornament language, with etched-metal and medallic surfaces, exact but warm lines, signs of handwork and time wear, a centred yet not rigidly symmetrical weight in calm whitespace, deep blues, aged metals and warm mineral tones drawn from the photo, and only faint inscription-like text. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-339 or asks for a future relic, ancient-future medal, bas-relief emblem or sacred engineering symbol from a photo.",
+  "skill_description": "XXD Panel 339｜Dark Gold Disc · Metal Bas-Relief · Temple Inscription Stele: keeps the photo and draws out its deeper character, relationships and rhythm as one small worn medal in low relief, as if found by a future archaeologist — ancient sacred order and precise engineering merge into a single ornament language, with etched-metal and medallic surfaces, exact but warm lines, signs of handwork and time wear, a centred yet not rigidly symmetrical weight in calm whitespace, deep blues, aged metals and warm mineral tones drawn from the photo, and only faint inscription-like text. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-339 or asks for a future relic, ancient-future medal, bas-relief emblem or sacred engineering symbol from a photo. Formerly Future Relic.",
   "short_description": "黑底暗金圆盘·金属浅浮雕·神殿铭文碑：把照片的气质收成一枚被时间磨过、古老秩序与精密制造合一的浅浮雕纪念章",
   "zh-CN": {
     "name": "黑底暗金圆盘·金属浅浮雕·神殿铭文碑",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Future Relic",
+    "name": "Dark Gold Disc · Metal Bas-Relief · Temple Inscription Stele",
+    "old_name": "Future Relic",
+    "open": "The upper half stays a bright landscape; the lower half becomes a bas-relief in dark gold on a black ground. Mountains, seas and a football pitch lose their colour, set between rings and starbursts.",
+    "points": [
+      {
+        "title": "One yurt left",
+        "text": "In the grassland yurt image, the small yurts and fence in the distance are left out; only the large one nearby remains. A broad disc hangs above it, with a few rolling bands of grass below. One yurt beneath one disc looks like a totem carved into an emblem.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "A stadium turned astrolabe",
+        "text": "In the night-time football stadium image, the roof and pitch become flattened concentric ellipses. The kick-off spot at the centre rises into a golden sphere, with moon phases and starbursts arranged around it. Those celestial markers turn the stadium into an ancient astronomical instrument.",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "How do you pair precise markings with an old-world landscape without making them feel bolted together? Use the same material for both: render the scenery and the abstract structure as metal bas-relief and etching. Keep the palette to a dark ground and antique gold, and the engineering lines become patterns on an artefact.",
+    "trick_prompt": "Antique-gold metal bas-relief on a dark, worn ground; cast the subject, finely graduated rings and starbursts as one piece; retain the worn texture of an ancient artefact; avoid a digital vector look.",
+    "when": "Works well with photos of broad landscapes or orderly structures, such as valleys, winding rivers, stadium roofs or temples on hillsides.",
     "tagline": "Draws the character of your photo into one small low-relief medal from the future, worn by time.",
     "look": "The design does not copy the photo; it draws out the subject's character, relationships and rhythm into one small object, like a medal, devotional plaque or ancient relief with the structure of precision manufacturing. Old sacred order and mechanical engineering become one ornament, with lines that are exact but not cold and a surface of etched metal, handwork marks and time wear. The subject stands centred with real weight, yet keeps a little natural, grown variation within the order, surrounded by quiet empty space. Colours come from the photo and settle into deep blue, aged metal and warm mineral tones, and text is only a few traces like an inscription or archive record.",
     "traits": [
@@ -63,14 +80,31 @@
     ]
   },
   "ja": {
-    "name": "未来の聖遺物",
-    "tagline": "写真の気配を、時間にすり減った未来の浅浮き彫りの記念メダルにまとめます。",
+    "name": "黒地に鈍金の円盤・金属の浅浮彫り・神殿の銘文",
+    "old_name": "未来の聖遺物",
+    "open": "上半分は鮮やかな風景のまま、下半分は黒地に鈍金の浮彫りとして描かれています。山や海、サッカー場は色を失い、円環や星形の光とともに浮彫りにされています。",
+    "points": [
+      {
+        "title": "モンゴルのゲルを1棟だけ",
+        "text": "草原のゲルを描いた絵では、遠くの小さなゲルや柵は描かず、手前の大きなゲルだけを残しています。大きな円盤はゲルの後方の空に浮かび、足元には草原の起伏がいく筋も続いています。ゲルと円盤の組み合わせが、徽章に刻まれた紋章のように見えます。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "星盤に姿を変えた競技場",
+        "text": "夜のサッカー場を描いた絵では、屋根とピッチが同心円状の楕円に置き換えられています。センターサークルのキックオフ地点が金色の球のように盛り上がり、その周りには月相と星形の光が並びます。こうした天体の目印によって、スタジアムが古代の星盤に姿を変えています。",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "精密な目盛りと古びた風景を、どうすれば無理なくひとつに見せられるでしょう。風景も抽象的な構造も、金属の浅浮彫りとエッチングで表し、同じ素材感にそろえます。色を暗い地色と鈍金に絞れば、工学的な線も器物の模様に見えてきます。",
+    "trick_prompt": "暗色の風化した板に施した鈍金の金属浅浮彫り。主役、精密な目盛りの環、星形の光がひとつながりに鋳造されたように表現し、古い器物の摩耗感を残す。デジタルなベクター画像のような印象は避ける。",
+    "when": "広がりのある地形や整った構造物の写真に向いています。たとえば谷、曲がりくねった川、スタジアムのドーム、山腹の寺院です。",
+    "tagline": "写真の雰囲気を、時を経て摩耗した未来の浅浮彫りメダルに凝縮します。",
     "look": "写真をなぞらず、主役の気配、関係、リズムを一つの小さな器物に凝縮します。記念メダル、聖牌、古代のレリーフのようでいて、精密な製造の構造も備えています。古い神聖な秩序と機械工学が同じ一つの文様になり、線は正確でも冷たくなく、表面には金属のエッチング、手仕事の跡、時間による摩耗があります。主役は中央に重みをもって立ちながら、秩序の中に自然に育ったような揺らぎを少し残し、周りには静かな余白があります。色は写真から取り、深い青、古びた金属、温かな鉱物の色にまとまり、文字は銘文や記録のような痕跡がわずかにあるだけです。",
     "traits": [
       "未来の遺物",
-      "浅浮き彫り",
+      "浅浮彫り",
       "金属エッチング",
-      "古代と未来",
+      "古代の未来",
       "中心の秩序"
     ],
     "good": [
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "미래 성물",
-    "tagline": "사진의 기운을 시간에 닳은 미래의 얕은 부조 기념 메달 하나로 담아냅니다.",
+    "name": "검은 바탕 금빛 원반 · 금속 얕은 부조 · 신전 명문비",
+    "old_name": "미래 성물",
+    "open": "위쪽 절반은 여전히 선명한 풍경이고, 아래쪽 절반은 검은 바탕에 어두운 금빛 부조로 눌러 담았어요. 산과 바다, 축구장은 색을 벗고 원형 고리와 별 모양 광채 사이에 새겨졌어요.",
+    "points": [
+      {
+        "title": "게르 하나만 남기기",
+        "text": "초원 위 게르 그림에서는 멀리 있는 작은 게르와 울타리를 그리지 않고, 가까이에 있는 큰 게르 하나만 남겼어요. 머리 위에는 커다란 원반이 떠 있고, 발아래에는 완만하게 굽이치는 풀밭 선이 몇 줄 놓였어요. 텐트 하나와 원반 하나가 어우러져 배지에 새겨진 토템처럼 보여요.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "축구장을 천체 관측기로",
+        "text": "밤 축구장 그림에서는 지붕과 경기장을 동심 타원으로 눌러 표현했어요. 센터 서클의 중앙 킥오프 지점은 금빛 구슬처럼 솟아 있고, 둘레에는 달의 위상과 별 모양 광채가 놓였어요. 이런 천문 표식 덕분에 경기장이 오래된 천체 관측기처럼 보여요.",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "정교한 눈금과 오래된 풍경을 어떻게 함께 써야 어색하지 않을까요? 같은 재질감으로 통일하면 돼요. 풍경과 추상 구조를 모두 금속 얕은 부조 질감과 에칭으로 표현해요. 색을 어두운 바탕과 짙은 금빛으로 한정하면, 공학적인 선이 기물의 문양처럼 보여요.",
+    "trick_prompt": "어두운 마모 바탕판 위의 어두운 금빛 금속 얕은 부조, 주인공과 정밀한 눈금 고리와 별 모양 광채를 한 몸으로 주조, 오래된 기물의 마모 질감 유지, 디지털 벡터 느낌 피하기",
+    "when": "넓게 펼쳐진 지형이나 정돈된 구조가 담긴 사진에 잘 맞아요. 예를 들면 산골짜기, 굽이치는 강줄기, 경기장 돔, 산비탈의 사찰 사진이에요.",
+    "tagline": "사진의 분위기를 시간에 닳은 미래의 얕은 부조 기념장 하나에 담아요.",
     "look": "사진을 그대로 옮기지 않고, 주인공의 기운, 관계, 리듬을 작은 기물 하나로 끌어냅니다. 기념 메달, 성패, 고대 부조 같으면서도 정밀 제조의 구조를 지닙니다. 오래된 신성한 질서와 기계 공학이 하나의 문양이 되고, 선은 정확하되 차갑지 않으며 표면에는 금속 에칭, 손작업 흔적, 시간의 마모가 있습니다. 주인공은 가운데에서 무게 있게 서 있지만 질서 속에 자연스럽게 자란 듯한 변화를 조금 남기고, 주변은 고요한 여백입니다. 색은 사진에서 가져와 깊은 파랑, 오래된 금속, 따뜻한 광물색으로 모이고, 글자는 명문이나 기록 같은 흔적 몇 줄뿐입니다.",
     "traits": [
       "미래 유물",
       "얕은 부조",
       "금속 에칭",
-      "고대와 미래",
-      "중심 질서"
+      "고대의 미래",
+      "중심의 질서"
     ],
     "good": [
       "장엄하거나 의식적인 분위기의 인물: 옆얼굴 초상, 감은 눈, 모은 두 손, 곧은 선 자세",
@@ -107,13 +158,30 @@
     ]
   },
   "ar": {
-    "name": "أثر المستقبل",
-    "tagline": "يستخلص روح صورتك في ميدالية صغيرة بنقش بارز خفيف من المستقبل، أبلاها الزمن.",
+    "name": "قرص ذهبي داكن · نقش معدني بارز · لوح نقوش من معبد",
+    "old_name": "أثر المستقبل",
+    "open": "في الجزء العلوي، مشهد طبيعي زاهي الألوان؛ وفي الجزء السفلي، يتحول المشهد إلى نقش بارز بلون ذهبي داكن على خلفية سوداء. تفقد الجبال والبحار وملعب كرة القدم ألوانها، وتستقر بين الحلقات والأشعة النجمية.",
+    "points": [
+      {
+        "title": "خيمة منغولية واحدة فقط",
+        "text": "في صورة السهوب والخيمة المنغولية، اختفت الخيام الصغيرة البعيدة والأسوار، وبقيت الخيمة الكبيرة القريبة وحدها. فوقها قرص كبير مستدير، وتحتها بضعة خطوط ترسم تموجات العشب. خيمة واحدة وقرص واحد؛ كأنهما رمز محفور على شارة.",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "الملعب يتحول إلى قرص فلكي",
+        "text": "في صورة ملعب كرة القدم ليلاً، اختُزلت القبة والملعب إلى أشكال بيضوية متحدة المركز. تحولت نقطة ركلة البداية في دائرة الوسط إلى كرة ذهبية بارزة، ورتبت حولها أطوار القمر والأشعة النجمية. بهذه العلامات الفلكية، يبدو الملعب كأنه أداة رصد نجوم قديمة.",
+        "sample": "sample-04.png"
+      }
+    ],
+    "trick": "كيف تنسجم علامات القياس الدقيقة مع مشهد قديم من دون أن تبدو ملصقةً به؟ اجمعهما في خامة واحدة: اجعل المشهد والبنية التجريدية كليهما بنقش معدني بارز ضحل مع حفر. وحّد الألوان في خلفية داكنة وذهب داكن، فتغدو الخطوط الهندسية زخارفَ على قطعة معدنية.",
+    "trick_prompt": "نقش بارز معدني بلون ذهبي داكن على لوح داكن متآكل، اجعل العنصر الرئيسي وحلقات التدريج الدقيقة والأشعة النجمية مصبوبةً معاً في قطعة واحدة، مع الحفاظ على ملمس قطعة أثرية بالية، وتجنّب مظهر الرسوم المتجهية الرقمية.",
+    "when": "يناسب صور التضاريس الواسعة أو البنى المنتظمة، مثل الوديان ومجاري الأنهار المتعرجة وقباب الملاعب، أو المعابد على سفوح الجبال.",
+    "tagline": "يحوّل طابع الصورة إلى ميدالية صغيرة منقوشة نقشاً بارزاً ضحلاً، كأن الزمن قد أبلاها.",
     "look": "لا ينسخ التصميم الصورة، بل يستخلص طبع العنصر وعلاقاته وإيقاعه في قطعة صغيرة واحدة، تشبه ميدالية أو لوحاً تعبّدياً أو نقشاً بارزاً قديماً، ولها في الوقت نفسه بنية التصنيع الدقيق. يصير النظام المقدّس القديم والهندسة الميكانيكية زخرفة واحدة، بخطوط دقيقة غير باردة وسطح فيه حفر معدني وآثار عمل يدوي وتآكل الزمن. يقف العنصر في الوسط بثقل واضح، لكنه يحتفظ ضمن هذا النظام بشيء من التنوّع الطبيعي النامي، ويحيط به فراغ هادئ. تُؤخذ الألوان من الصورة وتميل إلى الأزرق العميق والمعادن القديمة والألوان المعدنية الترابية الدافئة، ولا يظهر من النص إلا آثار قليلة تشبه نقشاً أو سجلاً أرشيفياً.",
     "traits": [
       "أثر من المستقبل",
-      "نقش بارز خفيف",
-      "معدن محفور",
+      "نقش بارز",
+      "حفر على المعدن",
       "قديم ومستقبلي",
       "نظام مركزي"
     ],

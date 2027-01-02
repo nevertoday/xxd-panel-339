@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 339｜Future Relic
+# XXD Panel 339｜Dark Gold Disc · Metal Bas-Relief · Temple Inscription Stele
 
 **Draws the character of your photo into one small low-relief medal from the future, worn by time.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The upper half stays a bright landscape; the lower half becomes a bas-relief in dark gold on a black ground. Mountains, seas and a football pitch lose their colour, set between rings and starbursts.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="One yurt left"><br><strong>One yurt left</strong><br>In the grassland yurt image, the small yurts and fence in the distance are left out; only the large one nearby remains. A broad disc hangs above it, with a few rolling bands of grass below. One yurt beneath one disc looks like a totem carved into an emblem.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-04.png" alt="A stadium turned astrolabe"><br><strong>A stadium turned astrolabe</strong><br>In the night-time football stadium image, the roof and pitch become flattened concentric ellipses. The kick-off spot at the centre rises into a golden sphere, with moon phases and starbursts arranged around it. Those celestial markers turn the stadium into an ancient astronomical instrument.</td>
+  </tr>
+</table>
+
+**Steal this trick:** How do you pair precise markings with an old-world landscape without making them feel bolted together? Use the same material for both: render the scenery and the abstract structure as metal bas-relief and etching. Keep the palette to a dark ground and antique gold, and the engineering lines become patterns on an artefact.
+
+Copy this line:
+
+> Antique-gold metal bas-relief on a dark, worn ground; cast the subject, finely graduated rings and starbursts as one piece; retain the worn texture of an ancient artefact; avoid a digital vector look.
+
+**When to use it:** Works well with photos of broad landscapes or orderly structures, such as valleys, winding rivers, stadium roofs or temples on hillsides.
+
+**Formerly:** Future Relic<br>**Keywords:** Future relic · Low relief · Etched metal · Ancient future · Central order
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 339 prompt.
 
-- **What it looks like:** The design does not copy the photo; it draws out the subject's character, relationships and rhythm into one small object, like a medal, devotional plaque or ancient relief with the structure of precision manufacturing. Old sacred order and mechanical engineering become one ornament, with lines that are exact but not cold and a surface of etched metal, handwork marks and time wear. The subject stands centred with real weight, yet keeps a little natural, grown variation within the order, surrounded by quiet empty space. Colours come from the photo and settle into deep blue, aged metal and warm mineral tones, and text is only a few traces like an inscription or archive record.
-- **Keywords:** Future relic · Low relief · Etched metal · Ancient future · Central order
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
